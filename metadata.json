@@ -1,0 +1,6 @@
+{
+  "name": "Focus Lock",
+  "description": "Digital distraction-control and focus session protector with legitimate Android app restriction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

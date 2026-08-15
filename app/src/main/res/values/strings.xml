@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Focus Lock</string>
+    <string name="accessibility_service_description">Focus Lock uses this service solely to detect when selected distracting apps are opened during an active Focus Session and gently redirect you back to your focus task. No personal or typing data is ever collected, monitored, or transmitted.</string>
+    <string name="notification_channel_active_session">Active Focus Session</string>
+    <string name="notification_channel_active_session_desc">Displays live countdown and controls for your active focus session.</string>
+    <string name="notification_channel_reminders">Focus Reminders &amp; Schedules</string>
+    <string name="notification_channel_reminders_desc">Notifies you about scheduled focus blocks and session completion.</string>
+</resources>
